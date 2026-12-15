@@ -2,9 +2,9 @@
 
 ### 👀 I’m interested in 
 
-- Objective Tracking
+- Population Dynamics
 - Kalman Filters
-- Deep Learning
+- Control Theory
 
 ## 🔭I’m currently coding with
 
@@ -22,8 +22,8 @@
 
 ## 🌱 I’m currently learning
 
-- Rust
 - Julia
+- Rust
 
 ## 📈 Languages
 
